@@ -1,0 +1,129 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Xiaodi Mai, M2 physics student at Université Paris-Saclay. Current research: ultrafast quantum photoacoustics at LSI, École Polytechnique.">
+  <title>Xiaodi Mai | Research and Education</title>
+  <style>
+    :root {
+      color-scheme: light dark;
+      --background: #fff;
+      --text: #19212a;
+      --muted: #4a5661;
+      --link: #174e76;
+      --rule: #d7dce0;
+    }
+    @media (prefers-color-scheme: dark) {
+      :root {
+        --background: #171a1d;
+        --text: #edf1f4;
+        --muted: #b6c0c9;
+        --link: #9dcdeb;
+        --rule: #41494f;
+      }
+    }
+    *, *::before, *::after { box-sizing: border-box; }
+    html { background: var(--background); }
+    body {
+      max-width: 48rem;
+      margin: 0 auto;
+      padding: clamp(1.25rem, 5vw, 3rem);
+      color: var(--text);
+      font: 1rem/1.6 system-ui, sans-serif;
+    }
+    header { padding-bottom: 1.35rem; border-bottom: 1px solid var(--rule); }
+    section { padding-block: 1.5rem; }
+    section + section { border-top: 1px solid var(--rule); }
+    h1, h2, h3, p { margin: 0; }
+    h1, h2, h3 { line-height: 1.22; }
+    h1 { font-size: clamp(2.15rem, 6vw, 3rem); font-weight: 680; }
+    h2 { font-size: clamp(1.38rem, 4vw, 1.7rem); font-weight: 650; }
+    h3 { font-size: 1.07rem; font-weight: 650; }
+    p + p { margin-top: .65rem; }
+    .role { margin-top: .4rem; }
+    nav ul { display: flex; flex-wrap: wrap; gap: .3rem 1.25rem; margin: .95rem 0 0; padding: 0; list-style: none; }
+    nav a { display: inline-block; padding-block: .2rem; }
+    a { color: var(--link); text-underline-offset: .17em; }
+    a:hover { text-decoration-thickness: .13em; }
+    a:focus-visible { outline: 2px solid currentColor; outline-offset: 3px; }
+    .skip { position: absolute; inset: .5rem auto auto .5rem; transform: translateY(-150%); padding: .3rem .6rem; background: var(--background); }
+    .skip:focus { transform: none; }
+    .label { margin-bottom: .4rem; font-size: .9rem; font-weight: 630; color: var(--muted); }
+    .meta { margin-top: .26rem; font-size: .92rem; color: var(--muted); }
+    .description { margin-top: .6rem; }
+    article { margin-top: 1.12rem; }
+    article + article { padding-top: 1.05rem; border-top: 1px solid var(--rule); }
+  </style>
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+  <header>
+    <h1>Xiaodi Mai</h1>
+    <p class="role">M2 physics student at Université Paris-Saclay</p>
+    <nav aria-label="Main navigation">
+      <ul>
+        <li><a href="#research">Current research</a></li>
+        <li><a href="#experience">Other experience</a></li>
+        <li><a href="#education">Education</a></li>
+        <li><a href="Xiaodi_Mai_CV.pdf">CV (PDF)</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main id="main" tabindex="-1">
+    <section id="research" aria-labelledby="research-title">
+      <p class="label">Current M2 research project</p>
+      <h2 id="research-title">Ultrafast quantum photoacoustics on active nanostructures and metasurfaces</h2>
+      <p class="meta">PCnano team, <a href="https://lsi.ip-paris.fr/">Laboratoire des Solides Irradiés (LSI)</a>, École Polytechnique</p>
+      <p class="description">I am investigating how plasmonic, magnetoplasmonic and acoustic interactions could control the emission dynamics of quantum nanostructures excited by femtosecond laser pulses.</p>
+      <p>The project includes MATLAB modelling and preliminary data analysis. Experimental training covers pump–probe spectroscopy and time-resolved photoluminescence using time-correlated single-photon counting (TCSPC).</p>
+    </section>
+
+    <section id="experience" aria-labelledby="experience-title">
+      <h2 id="experience-title">Other research and laboratory experience</h2>
+
+      <article>
+        <h3>M2 laboratory training</h3>
+        <p class="meta">C2N and partner laboratories · Sep 2026–present</p>
+        <p class="description">Cleanroom training covers UV and electron-beam lithography, thin-film deposition and etching. Other lab work includes microscopy and capacitance–voltage measurements.</p>
+      </article>
+
+      <article>
+        <h3>Design and fabrication of high-Q microring resonators</h3>
+        <p class="meta">Master’s dissertation, NTU Singapore · Jan–Nov 2026</p>
+        <p class="description">I modelled a single-bus silicon nitride microring near 1550&nbsp;nm in Ansys Lumerical. For a 1.0&nbsp;µm coupling gap and an assumed propagation loss of 10.4&nbsp;dB/m, the model predicted a loaded Q of 1.97&nbsp;×&nbsp;10<sup>6</sup> and an extinction ratio of 18.8&nbsp;dB.</p>
+      </article>
+
+      <article>
+        <h3>Combustion modelling in a two-stroke engine</h3>
+        <p class="meta">Bachelor’s thesis, Hunan University · Dec 2024–May 2025</p>
+        <p class="description">I used Ansys Fluent and CONVERGE CFD to examine how ignition timing, injection pressure and fuel temperature affect aviation kerosene combustion.</p>
+      </article>
+    </section>
+
+    <section id="education" aria-labelledby="education-title">
+      <h2 id="education-title">Education</h2>
+
+      <article>
+        <h3><a href="https://www.universite-paris-saclay.fr/en">Université Paris-Saclay</a></h3>
+        <p class="meta">Sep 2026–Sep 2027 (expected)</p>
+        <p class="description">M2 in Fundamental Physics and Applications</p>
+        <p><a href="https://www.master-qlmn.universite-paris-saclay.fr/">Quantum, Light, Materials and Nano Sciences (QLMN)</a> · Nanodevices and Technologies track</p>
+      </article>
+
+      <article>
+        <h3><a href="https://www.ntu.edu.sg/">Nanyang Technological University</a></h3>
+        <p class="meta">Singapore · Aug 2025–Dec 2026</p>
+        <p class="description">MSc in Nanotechnology and Nanoscience</p>
+      </article>
+
+      <article>
+        <h3><a href="https://www-en.hnu.edu.cn/">Hunan University</a></h3>
+        <p class="meta">China · Sep 2021–Jun 2025</p>
+        <p class="description">BEng in Energy and Power Engineering</p>
+      </article>
+    </section>
+  </main>
+</body>
+</html>
