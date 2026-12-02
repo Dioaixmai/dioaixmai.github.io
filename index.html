@@ -3,127 +3,195 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="description" content="Xiaodi Mai, M2 physics student at Université Paris-Saclay. Current research: ultrafast quantum photoacoustics at LSI, École Polytechnique.">
-  <title>Xiaodi Mai | Research and Education</title>
+  <meta name="description" content="Xiaodi Mai, M2 physics student at Université Paris-Saclay, working on ultrafast quantum photoacoustics with the PCnano team at LSI, École Polytechnique.">
+  <meta name="theme-color" content="#131e2c">
+  <title>Xiaodi Mai | Research</title>
   <style>
     :root {
-      color-scheme: light dark;
-      --background: #fff;
-      --text: #19212a;
-      --muted: #4a5661;
-      --link: #174e76;
-      --rule: #d7dce0;
-    }
-    @media (prefers-color-scheme: dark) {
-      :root {
-        --background: #171a1d;
-        --text: #edf1f4;
-        --muted: #b6c0c9;
-        --link: #9dcdeb;
-        --rule: #41494f;
-      }
+      color-scheme: light;
+      --paper: #f7f8f6;
+      --ink: #172534;
+      --muted: #4a5967;
+      --line: #cdd7db;
+      --teal: #126259;
+      --night: #131e2c;
+      --mint: #a7e4d8;
+      --serif: Georgia, "Times New Roman", serif;
+      --sans: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
     }
     *, *::before, *::after { box-sizing: border-box; }
-    html { background: var(--background); }
-    body {
-      max-width: 48rem;
-      margin: 0 auto;
-      padding: clamp(1.25rem, 5vw, 3rem);
-      color: var(--text);
-      font: 1rem/1.6 system-ui, sans-serif;
-    }
-    header { padding-bottom: 1.35rem; border-bottom: 1px solid var(--rule); }
-    section { padding-block: 1.5rem; }
-    section + section { border-top: 1px solid var(--rule); }
-    h1, h2, h3, p { margin: 0; }
-    h1, h2, h3 { line-height: 1.22; }
-    h1 { font-size: clamp(2.15rem, 6vw, 3rem); font-weight: 680; }
-    h2 { font-size: clamp(1.38rem, 4vw, 1.7rem); font-weight: 650; }
-    h3 { font-size: 1.07rem; font-weight: 650; }
-    p + p { margin-top: .65rem; }
-    .role { margin-top: .4rem; }
-    nav ul { display: flex; flex-wrap: wrap; gap: .3rem 1.25rem; margin: .95rem 0 0; padding: 0; list-style: none; }
-    nav a { display: inline-block; padding-block: .2rem; }
-    a { color: var(--link); text-underline-offset: .17em; }
-    a:hover { text-decoration-thickness: .13em; }
-    a:focus-visible { outline: 2px solid currentColor; outline-offset: 3px; }
-    .skip { position: absolute; inset: .5rem auto auto .5rem; transform: translateY(-150%); padding: .3rem .6rem; background: var(--background); }
+    body { margin: 0; background: var(--paper); color: var(--ink); font: 1rem/1.65 var(--sans); }
+    a { color: inherit; text-underline-offset: .22em; }
+    a:hover { text-decoration-thickness: .14em; }
+    a:focus-visible { outline: 2px solid currentColor; outline-offset: 4px; }
+    p, h1, h2, h3, dl, dd { margin: 0; }
+    h1, h2, h3 { font-family: var(--serif); font-weight: 400; line-height: 1.1; }
+    .wrap { width: min(69rem, 100% - 3rem); margin-inline: auto; }
+    .skip { position: absolute; z-index: 3; left: 1rem; top: 1rem; padding: .5rem 1rem; background: white; color: var(--ink); transform: translateY(-200%); }
     .skip:focus { transform: none; }
-    .label { margin-bottom: .4rem; font-size: .9rem; font-weight: 630; color: var(--muted); }
-    .meta { margin-top: .26rem; font-size: .92rem; color: var(--muted); }
-    .description { margin-top: .6rem; }
-    article { margin-top: 1.12rem; }
-    article + article { padding-top: 1.05rem; border-top: 1px solid var(--rule); }
+    .masthead { background: var(--night); color: #f8fafb; }
+    .topbar { display: flex; align-items: center; justify-content: space-between; gap: .75rem 2rem; flex-wrap: wrap; padding-block: 1.05rem; border-bottom: 1px solid #ffffff30; }
+    .brand { display: inline-flex; align-items: center; gap: .7rem; font-size: .95rem; font-weight: 650; text-decoration: none; }
+    .brand::before { content: ""; width: .87rem; height: .87rem; border: 1px solid var(--mint); border-radius: 50%; box-shadow: inset 0 0 0 3px var(--night), inset 0 0 0 5px var(--mint); }
+    nav ul { display: flex; gap: .25rem clamp(1rem, 4vw, 2rem); flex-wrap: wrap; margin: 0; padding: 0; list-style: none; }
+    nav a { display: inline-block; padding-block: .35rem; font-size: .92rem; color: #e3eaf0; text-decoration: none; }
+    nav a:hover { text-decoration: underline; }
+    .intro { padding-block: clamp(2.6rem, 6vw, 4.7rem); }
+    .role { color: var(--mint); font-weight: 600; font-size: .9rem; }
+    h1 { margin-block: .25rem .6rem; font-size: clamp(3.2rem, 7vw, 6rem); letter-spacing: -.065em; }
+    .focus { color: #edf3f7; font: clamp(1.6rem, 3.2vw, 2.45rem)/1.15 var(--serif); letter-spacing: -.025em; }
+    .intro-copy { color: #cbd6e0; max-width: 35rem; margin-top: 1.05rem; }
+    .actions { display: flex; gap: .7rem 1.25rem; flex-wrap: wrap; align-items: center; margin-top: 1.55rem; }
+    .primary-action { display: inline-block; border-radius: .22rem; padding: .57rem .95rem; color: #112d2b; background: var(--mint); font-weight: 680; text-decoration: none; }
+    .primary-action:hover { background: #d3f4ed; }
+    .secondary-action { font-weight: 550; color: var(--mint); }
+    .section { padding-block: clamp(2.6rem, 6vw, 4.65rem); }
+    .section + .section { border-top: 1px solid var(--line); }
+    .section h2 { font-size: clamp(2.1rem, 4vw, 3.25rem); letter-spacing: -.04em; margin-bottom: 1.45rem; }
+    .project-label { color: var(--teal); font-size: .95rem; font-weight: 700; margin-bottom: .6rem; }
+    .featured h2 { max-width: 24ch; margin-bottom: 1.05rem; }
+    .affiliation { color: var(--muted); font-size: .95rem; }
+    .affiliation a, .degree a { color: var(--teal); }
+    .research-question { max-width: 65ch; margin-top: 1rem; font-size: 1.1rem; }
+    .workstreams { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: .9rem 2rem; margin-top: 1.35rem; padding: 1.05rem 1.2rem; border-left: 2px solid #44887e; background: #e8f1ee; }
+    .workstreams dt { color: var(--teal); font-weight: 700; }
+    .workstreams dd { margin-top: .25rem; }
+    .project-direction { max-width: 72ch; margin-top: 1rem; color: var(--muted); }
+    .entry { display: grid; grid-template-columns: minmax(0, 14rem) minmax(0, 1fr); gap: .45rem clamp(1.25rem, 4vw, 3.6rem); padding-block: 1.4rem; border-top: 1px solid var(--line); }
+    .entry:last-child { padding-bottom: 0; }
+    .meta { font-size: .93rem; color: var(--muted); line-height: 1.5; }
+    .meta strong { display: block; color: var(--teal); font-weight: 700; }
+    .meta span { display: block; margin-top: .13rem; }
+    .entry h3 { font-size: clamp(1.45rem, 2.6vw, 2.05rem); letter-spacing: -.026em; max-width: 36ch; }
+    .entry p { margin-top: .65rem; max-width: 71ch; }
+    .entry .note { color: var(--muted); font-size: .91rem; }
+    .education { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 1.45rem; }
+    .degree { border-top: 1px solid var(--line); padding-top: .9rem; }
+    .degree h3 { font-size: 1.39rem; margin-block: .45rem; }
+    .degree p { color: var(--muted); }
+    .degree .dates { color: var(--teal); font-size: .9rem; font-weight: 650; }
+    .degree .course { margin-top: .45rem; font-size: .92rem; }
+    @media (max-width: 52rem) {
+      .entry { grid-template-columns: minmax(0, 11rem) minmax(0, 1fr); }
+    }
+    @media (max-width: 41rem) {
+      .wrap { width: calc(100% - 2rem); }
+      .entry, .education, .workstreams { grid-template-columns: 1fr; }
+      .education { gap: 1.2rem; }
+    }
   </style>
 </head>
-<body>
+<body id="top">
   <a class="skip" href="#main">Skip to content</a>
-  <header>
-    <h1>Xiaodi Mai</h1>
-    <p class="role">M2 physics student at Université Paris-Saclay</p>
-    <nav aria-label="Main navigation">
-      <ul>
-        <li><a href="#research">Current research</a></li>
-        <li><a href="#experience">Other experience</a></li>
-        <li><a href="#education">Education</a></li>
-        <li><a href="Xiaodi_Mai_CV.pdf">CV (PDF)</a></li>
-      </ul>
-    </nav>
+  <header class="masthead">
+    <div class="topbar wrap">
+      <a class="brand" href="#top">Xiaodi Mai</a>
+      <nav aria-label="Main navigation">
+        <ul>
+          <li><a href="#research">LSI Research</a></li>
+          <li><a href="#education">Education</a></li>
+        </ul>
+      </nav>
+    </div>
+
+    <div class="intro wrap">
+      <div>
+        <p class="role">M2 Physics · Université Paris-Saclay</p>
+        <h1>Xiaodi Mai</h1>
+        <p class="focus">Ultrafast quantum photoacoustics</p>
+        <p class="intro-copy">I am working on my M2 research project with the PCnano team at the Laboratoire des Solides Irradiés (LSI), École Polytechnique. My focus is on controlling light emission from quantum nanostructures with ultrafast excitation.</p>
+        <div class="actions">
+          <a class="primary-action" href="#research">Explore my LSI project</a>
+          <a class="secondary-action" href="Xiaodi_Mai_CV.pdf">View CV (PDF)</a>
+        </div>
+      </div>
+    </div>
   </header>
 
-  <main id="main" tabindex="-1">
-    <section id="research" aria-labelledby="research-title">
-      <p class="label">Current M2 research project</p>
+  <main class="wrap" id="main" tabindex="-1">
+    <section class="section featured" id="research" aria-labelledby="research-title">
+      <p class="project-label">Current M2 research project</p>
       <h2 id="research-title">Ultrafast quantum photoacoustics on active nanostructures and metasurfaces</h2>
-      <p class="meta">PCnano team, <a href="https://lsi.ip-paris.fr/">Laboratoire des Solides Irradiés (LSI)</a>, École Polytechnique</p>
-      <p class="description">I am investigating how plasmonic, magnetoplasmonic and acoustic interactions could control the emission dynamics of quantum nanostructures excited by femtosecond laser pulses.</p>
-      <p>The project includes MATLAB modelling and preliminary data analysis. Experimental training covers pump–probe spectroscopy and time-resolved photoluminescence using time-correlated single-photon counting (TCSPC).</p>
+      <p class="affiliation">PCnano team, <a href="https://lsi.ip-paris.fr/" aria-label="Laboratoire des Solides Irradiés website">LSI</a>, École Polytechnique</p>
+      <p class="research-question">The project asks how plasmonic, magnetoplasmonic and acoustic interactions can be used to control the time-resolved photoluminescence of quantum nanostructures excited by femtosecond laser pulses.</p>
+      <dl class="workstreams">
+        <div>
+          <dt>Modelling and data analysis</dt>
+          <dd>Literature review, introductory theoretical work and MATLAB modelling, and preliminary analysis of experimental data.</dd>
+        </div>
+        <div>
+          <dt>Experimental training</dt>
+          <dd>Supervised familiarisation with time-resolved pump–probe spectroscopy and photoluminescence measurements, including time-correlated single-photon counting (TCSPC).</dd>
+        </div>
+      </dl>
+      <p class="project-direction">This project lays the groundwork for experiments that combine photoacoustic and photoluminescence measurements to study nanoscale light emitters.</p>
     </section>
 
-    <section id="experience" aria-labelledby="experience-title">
+    <section class="section" id="experience" aria-labelledby="experience-title">
       <h2 id="experience-title">Other research and laboratory experience</h2>
 
-      <article>
-        <h3>M2 laboratory training</h3>
-        <p class="meta">C2N and partner laboratories · Sep 2026–present</p>
-        <p class="description">Cleanroom training covers UV and electron-beam lithography, thin-film deposition and etching. Other lab work includes microscopy and capacitance–voltage measurements.</p>
+      <article class="entry">
+        <div class="meta">
+          <strong>M2 laboratory training</strong>
+          <span>C2N and partner laboratories</span>
+          <span>Sep 2026–present</span>
+        </div>
+        <div>
+          <h3>Nanofabrication and device characterisation</h3>
+          <p>Training through the Université Paris-Saclay M2 curriculum covers cleanroom lithography (UV and electron-beam), thin-film deposition and etching, microscopy (SEM, TEM, AFM and STM), and capacitance–voltage measurements.</p>
+        </div>
       </article>
 
-      <article>
-        <h3>Design and fabrication of high-Q microring resonators</h3>
-        <p class="meta">Master’s dissertation, NTU Singapore · Jan–Nov 2026</p>
-        <p class="description">I modelled a single-bus silicon nitride microring near 1550&nbsp;nm in Ansys Lumerical. For a 1.0&nbsp;µm coupling gap and an assumed propagation loss of 10.4&nbsp;dB/m, the model predicted a loaded Q of 1.97&nbsp;×&nbsp;10<sup>6</sup> and an extinction ratio of 18.8&nbsp;dB.</p>
+      <article class="entry">
+        <div class="meta">
+          <strong>Master’s dissertation</strong>
+          <span>NTU Singapore</span>
+          <span>Jan–Nov 2026</span>
+        </div>
+        <div>
+          <h3>Design and fabrication of high-Q microring resonators</h3>
+          <p>I modelled an air-clad, single-bus silicon nitride microring near 1550&nbsp;nm in Ansys Lumerical. I compared waveguide modes and bend losses, benchmarked a circuit model against an analytical transfer function, and estimated waveguide–resonator coupling from supermodes.</p>
+          <p class="note">The model predicted a loaded Q of 1.97&nbsp;×&nbsp;10<sup>6</sup> and an extinction ratio of 18.8&nbsp;dB for a 1.0&nbsp;µm coupling gap, assuming a total propagation loss of 10.4&nbsp;dB/m.</p>
+        </div>
       </article>
 
-      <article>
-        <h3>Combustion modelling in a two-stroke engine</h3>
-        <p class="meta">Bachelor’s thesis, Hunan University · Dec 2024–May 2025</p>
-        <p class="description">I used Ansys Fluent and CONVERGE CFD to examine how ignition timing, injection pressure and fuel temperature affect aviation kerosene combustion.</p>
+      <article class="entry">
+        <div class="meta">
+          <strong>Bachelor’s thesis</strong>
+          <span>Hunan University</span>
+          <span>Dec 2024–May 2025</span>
+        </div>
+        <div>
+          <h3>Combustion modelling in a two-stroke engine</h3>
+          <p>I used Ansys Fluent and CONVERGE CFD to model aviation kerosene atomisation, ignition and flame propagation, and studied the effects of ignition timing, injection pressure and fuel temperature.</p>
+        </div>
       </article>
     </section>
 
-    <section id="education" aria-labelledby="education-title">
+    <section class="section" id="education" aria-labelledby="education-title">
       <h2 id="education-title">Education</h2>
-
-      <article>
-        <h3><a href="https://www.universite-paris-saclay.fr/en">Université Paris-Saclay</a></h3>
-        <p class="meta">Sep 2026–Sep 2027 (expected)</p>
-        <p class="description">M2 in Fundamental Physics and Applications</p>
-        <p><a href="https://www.master-qlmn.universite-paris-saclay.fr/">Quantum, Light, Materials and Nano Sciences (QLMN)</a> · Nanodevices and Technologies track</p>
-      </article>
-
-      <article>
-        <h3><a href="https://www.ntu.edu.sg/">Nanyang Technological University</a></h3>
-        <p class="meta">Singapore · Aug 2025–Dec 2026</p>
-        <p class="description">MSc in Nanotechnology and Nanoscience</p>
-      </article>
-
-      <article>
-        <h3><a href="https://www-en.hnu.edu.cn/">Hunan University</a></h3>
-        <p class="meta">China · Sep 2021–Jun 2025</p>
-        <p class="description">BEng in Energy and Power Engineering</p>
-      </article>
+      <div class="education">
+        <article class="degree">
+          <p class="dates">Sep 2026–Sep 2027 (expected)</p>
+          <h3><a href="https://www.universite-paris-saclay.fr/en">Université Paris-Saclay</a></h3>
+          <p>Master in Fundamental Physics and Applications (M2)</p>
+          <p class="course"><a href="https://www.master-qlmn.universite-paris-saclay.fr/">Quantum, Light, Materials and Nano Sciences (QLMN)</a> · Nanodevices and Technologies track</p>
+        </article>
+        <article class="degree">
+          <p class="dates">Aug 2025–Dec 2026</p>
+          <h3><a href="https://www.ntu.edu.sg/">Nanyang Technological University</a></h3>
+          <p>MSc in Nanotechnology and Nanoscience</p>
+          <p class="course">Singapore</p>
+        </article>
+        <article class="degree">
+          <p class="dates">Sep 2021–Jun 2025</p>
+          <h3><a href="https://www-en.hnu.edu.cn/">Hunan University</a></h3>
+          <p>BEng in Energy and Power Engineering</p>
+          <p class="course">China</p>
+        </article>
+      </div>
     </section>
   </main>
+
 </body>
 </html>
